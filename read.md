@@ -132,6 +132,7 @@ To empower self-service analytics, the dashboard includes dynamic slicers:
 
 ## 📜 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for full details.
+Video Link - https://drive.google.com/file/d/1av1fen_nBsz1-qO7o4lK7uhnO0K9Z_kK/view?usp=drive_link
 
 ---
 
